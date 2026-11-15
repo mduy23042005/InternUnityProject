@@ -1,5 +1,4 @@
 ﻿using UnityEngine;
-using UnityEngine.Rendering;
 using UnityEngine.Tilemaps;
 
 public class BuildingController : MonoBehaviour
@@ -25,12 +24,15 @@ public class BuildingController : MonoBehaviour
             frontWallOriginalColors[i] = frontWallTilemaps[i].color;
         }
 
-        roofTilemaps = roof.GetComponentsInChildren<Tilemap>(true);
-        roofOriginalColors = new Color[roofTilemaps.Length];
-
-        for (int i = 0; i < roofTilemaps.Length; i ++)
+        if (roof != null)
         {
-            roofOriginalColors[i] = roofTilemaps[i].color;
+            roofTilemaps = roof.GetComponentsInChildren<Tilemap>(true);
+            roofOriginalColors = new Color[roofTilemaps.Length];
+
+            for (int i = 0; i < roofTilemaps.Length; i++)
+            {
+                roofOriginalColors[i] = roofTilemaps[i].color;
+            }
         }
     }
 
@@ -43,18 +45,22 @@ public class BuildingController : MonoBehaviour
             other.transform.SetParent(transform, true);
 
         SetAlpha(frontWallTilemaps, frontWallOriginalColors, fadedAlpha);
-        SetAlpha(roofTilemaps, roofOriginalColors, fadedAlpha);
+
+        if (roof != null)
+            SetAlpha(roofTilemaps, roofOriginalColors, fadedAlpha);
     }
     private void OnTriggerExit2D(Collider2D other)
     {
         if (!other.CompareTag("Player"))
             return;
 
-        if (other.transform.parent == transform)
+        if (gameObject.activeInHierarchy && other.transform.parent == transform)
             other.transform.SetParent(null, true);
 
         Restore(frontWallTilemaps, frontWallOriginalColors);
-        Restore(roofTilemaps, roofOriginalColors);
+
+        if (roof != null)
+            Restore(roofTilemaps, roofOriginalColors);
     }
 
     private void SetAlpha(Tilemap[] maps, Color[] originals, float a)

@@ -78,9 +78,7 @@ public class LoginView : MonoBehaviour, IUpdatable
     }
 
     public void OnFixedUpdate() { }
-
     public void OnLateUpdate() { }
-
     public void OnUpdate() { }
 
     private void LoadDatabase()

@@ -32,6 +32,7 @@ public class PlayerManager : MonoBehaviour, IUpdatable
         {
             player = PoolManager.Instance.Get(playerPrefab);
             player.GetComponent<SpriteRenderer>().sprite = Resources.Load<Sprite>($"Sprites/Appearance/{CacheManager.characters[idPlayer].appearance}");
+            player.transform.position = new Vector3(-10f, -5f, 0f);
         }
     }
 

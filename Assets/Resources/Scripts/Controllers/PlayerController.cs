@@ -7,7 +7,7 @@ public class PlayerController : MonoBehaviour, IUpdatable
     [SerializeField] private float moveSpeed = 2f;
 
     [SerializeField] private LayerMask obstacleMask = ~0; // layer được coi là vật cản
-    [SerializeField] private float skinWidth = 0.02f;     // khoảng hở nhỏ để không dính sát vật cản
+    [SerializeField] private float skinWidth = 0.05f;     // khoảng hở nhỏ để không dính sát vật cản
 
     private Rigidbody2D rb;
     private Camera cam;
