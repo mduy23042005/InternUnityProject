@@ -40,9 +40,12 @@ public class PlayerController : MonoBehaviour, IUpdatable
     public void OnUpdate()
     {
         // Update chỉ đọc input, không di chuyển
-        if (Mouse.current != null && Mouse.current.leftButton.isPressed)
+        var mouse = Mouse.current;
+        var held = mouse != null && mouse.leftButton.isPressed;
+        var position = mouse != null ? mouse.position.ReadValue() : Vector2.zero;
+        if (!RPG.HUD.RPGHUDController.BlocksWorldMouse(position, held) && held)
         {
-            Vector3 world = cam.ScreenToWorldPoint(Mouse.current.position.ReadValue());
+            Vector3 world = cam.ScreenToWorldPoint(position);
             targetPosition = world;
             isMoving = true;
         }
