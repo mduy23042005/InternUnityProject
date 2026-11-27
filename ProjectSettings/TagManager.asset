@@ -70,5 +70,8 @@ TagManager:
   - name: Roof
     uniqueID: 270582003
     locked: 0
+  - name: Player
+    uniqueID: 2689160267
+    locked: 0
   m_RenderingLayers:
   - Default

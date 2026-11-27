@@ -1,0 +1,125 @@
+
+Warrior.png
+size: 512,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+parts/Leg_upper_L
+  rotate: true
+  xy: 467, 259
+  size: 47, 40
+  orig: 49, 42
+  offset: 1, 1
+  index: -1
+parts/Leg_upper_R
+  rotate: false
+  xy: 467, 215
+  size: 42, 42
+  orig: 44, 44
+  offset: 1, 1
+  index: -1
+parts/arm_L
+  rotate: false
+  xy: 403, 242
+  size: 62, 115
+  orig: 64, 117
+  offset: 1, 1
+  index: -1
+parts/arm_R
+  rotate: true
+  xy: 207, 247
+  size: 61, 114
+  orig: 63, 116
+  offset: 1, 1
+  index: -1
+parts/body_Low
+  rotate: true
+  xy: 119, 285
+  size: 131, 86
+  orig: 133, 88
+  offset: 1, 1
+  index: -1
+parts/body_Upper
+  rotate: false
+  xy: 2, 313
+  size: 115, 103
+  orig: 117, 105
+  offset: 1, 1
+  index: -1
+parts/finger_back_L
+  rotate: true
+  xy: 207, 385
+  size: 31, 28
+  orig: 33, 30
+  offset: 1, 1
+  index: -1
+parts/finger_front_L
+  rotate: false
+  xy: 345, 335
+  size: 56, 51
+  orig: 58, 53
+  offset: 1, 1
+  index: -1
+parts/foot_L
+  rotate: true
+  xy: 2, 230
+  size: 81, 105
+  orig: 83, 107
+  offset: 1, 1
+  index: -1
+parts/foot_R
+  rotate: true
+  xy: 237, 310
+  size: 76, 106
+  orig: 78, 108
+  offset: 1, 1
+  index: -1
+parts/hand_L
+  rotate: true
+  xy: 389, 202
+  size: 38, 42
+  orig: 40, 44
+  offset: 1, 1
+  index: -1
+parts/hand_R
+  rotate: false
+  xy: 323, 217
+  size: 64, 63
+  orig: 66, 65
+  offset: 1, 1
+  index: -1
+parts/head
+  rotate: true
+  xy: 238, 388
+  size: 122, 163
+  orig: 124, 165
+  offset: 1, 1
+  index: -1
+parts/shield
+  rotate: false
+  xy: 403, 359
+  size: 107, 151
+  orig: 109, 153
+  offset: 1, 1
+  index: -1
+parts/shoulder_L
+  rotate: true
+  xy: 467, 308
+  size: 49, 43
+  orig: 51, 45
+  offset: 1, 1
+  index: -1
+parts/shoulder_R
+  rotate: false
+  xy: 345, 282
+  size: 56, 51
+  orig: 58, 53
+  offset: 1, 1
+  index: -1
+parts/weapon
+  rotate: false
+  xy: 2, 418
+  size: 234, 92
+  orig: 236, 94
+  offset: 1, 1
+  index: -1

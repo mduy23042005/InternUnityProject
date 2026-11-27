@@ -1,0 +1,220 @@
+fileFormatVersion: 2
+guid: 57ae878de1738cc45b6de140dc84170d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8288723879258755897
+    second: rossi_0
+  - first:
+      213: 7210361049702743819
+    second: rossi_1
+  - first:
+      213: -1314262347967313377
+    second: rossi_2
+  - first:
+      213: 7531231443160083333
+    second: rossi_3
+  - first:
+      213: 8416304944078903917
+    second: rossi_4
+  - first:
+      213: -4217175722747009259
+    second: rossi_5
+  - first:
+      213: 7448305058433874410
+    second: rossi_6
+  - first:
+      213: 8011783784089159992
+    second: rossi_7
+  - first:
+      213: -7159250352764628804
+    second: rossi_8
+  - first:
+      213: -8883343732222595780
+    second: rossi_9
+  - first:
+      213: 4035707389873372599
+    second: rossi_10
+  - first:
+      213: -4648098506436936832
+    second: rossi_11
+  - first:
+      213: -1398383465124081927
+    second: rossi_12
+  - first:
+      213: 3174767644874409167
+    second: rossi_13
+  - first:
+      213: 3737932441052586378
+    second: rossi_14
+  - first:
+      213: -6072159959481338821
+    second: rossi_15
+  - first:
+      213: 5708033649121328979
+    second: rossi_16
+  - first:
+      213: -3859266038308687643
+    second: rossi_17
+  - first:
+      213: -6551057461549100694
+    second: rossi_18
+  - first:
+      213: 8154659755458259590
+    second: rossi_19
+  - first:
+      213: -876385878017089336
+    second: rossi_20
+  - first:
+      213: 551058210348146173
+    second: rossi_21
+  - first:
+      213: 5405194465949692804
+    second: rossi_22
+  - first:
+      213: -1754762404586823426
+    second: rossi_23
+  - first:
+      213: 7815807457596124514
+    second: rossi_24
+  - first:
+      213: 540967539520590948
+    second: rossi_25
+  - first:
+      213: 7523119120920373983
+    second: rossi_26
+  - first:
+      213: 3398427602235985584
+    second: rossi_27
+  - first:
+      213: -9054709121849502913
+    second: rossi_28
+  - first:
+      213: 6436845726005856375
+    second: rossi_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 1
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 1
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
