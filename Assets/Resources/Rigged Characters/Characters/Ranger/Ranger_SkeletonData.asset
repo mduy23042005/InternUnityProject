@@ -13,9 +13,9 @@ MonoBehaviour:
   m_Name: Ranger_SkeletonData
   m_EditorClassIdentifier: spine-unity::Spine.Unity.SkeletonDataAsset
   atlasAssets:
-  - {fileID: 11400000, guid: 7d3a735448794944d8fe548998540f4f, type: 2}
+  - {fileID: 11400000, guid: 22942206ed10fe44b90d779d64a3e294, type: 2}
   scale: 0.01
-  skeletonJSON: {fileID: 4900000, guid: dba6de45394df95468fb3493c3268a70, type: 3}
+  skeletonJSON: {fileID: 4900000, guid: 642db4676c0877f4a9ba1746850a9fc8, type: 3}
   isUpgradingBlendModeMaterials: 0
   blendModeMaterials:
     requiresBlendModeMaterials: 0

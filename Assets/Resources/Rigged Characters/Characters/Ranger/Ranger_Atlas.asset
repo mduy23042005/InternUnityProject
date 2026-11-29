@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6b194f808b1af6499c93410e504af42, type: 3}
   m_Name: Ranger_Atlas
   m_EditorClassIdentifier: spine-unity::Spine.Unity.SpineAtlasAsset
-  atlasFile: {fileID: 4900000, guid: 27a6a751f285f9442bef09116f5d6dd2, type: 3}
+  atlasFile: {fileID: 4900000, guid: 2b527d19fa3ebd54dabd36b20097b022, type: 3}
   materials:
-  - {fileID: 2100000, guid: 3d6eba635e4f87d479491be8c1adf45b, type: 2}
+  - {fileID: 2100000, guid: 2e054f4ba82829e4abc732f45593cb1f, type: 2}
